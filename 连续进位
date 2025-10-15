@@ -1,0 +1,36 @@
+#include<bits/stdc++.h>
+#define int long long
+using namespace std;
+
+int n,x,y;
+int q;
+
+signed jia(int a){
+	if(a%10!=9){
+		return 1;
+	}
+	int cu=0;
+	while(a>0&&a%10==9){
+		cu++;
+		a/=10;
+	}
+	return cu+1;
+	
+}
+signed main(){
+	
+	int t;
+	cin>>t;
+	while(t--){
+		int a,b;
+		q=0;
+		cin>>a>>b;
+		while(a<b){
+			
+			
+			q+=jia(a);
+            a++;
+		}
+		cout<<q<<'\n';
+	}
+}
